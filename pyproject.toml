@@ -1,0 +1,17 @@
+[project]
+name = "bananamarkov"
+version = "0.1.0"
+description = "A tiny Markov chain CLI that always says banana."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+  { name = "codexrootutc20260322" }
+]
+
+[project.scripts]
+bananamarkov = "bananamarkov:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
